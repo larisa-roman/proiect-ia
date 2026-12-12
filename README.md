@@ -1,7 +1,7 @@
 # Optimizare 2D folosind Evoluția Diferențială (Differential Evolution)
 
 Proiect realizat în cadrul disciplinei **Inteligență Artificială**, care implementează algoritmul de **Evoluție Diferențială (DE) standard** pentru rezolvarea a două probleme practice de optimizare continuă în plan 2D: poziționarea routerelor Wi-Fi într-o clădire cu pereți și amplasarea depozitelor cu restricții de capacitate.
-
+       
 ---
 
 ## Descrierea proiectului
